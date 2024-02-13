@@ -5,7 +5,7 @@ The action is triggered when a new Release is made public, but first the release
 Follow this steps to prepare a new release:
 
 1. Edit `social_core/__init__.py` and update the release number in that module
-2. Edit `CHANGELOG.md` and update the `Unreleased` header with the release and proper tag link and date:
+2. Edit `CHANGELOG.md`, include missing changelog entries and update the `Unreleased` header with the release and proper tag link and date:
 
    From:
  
