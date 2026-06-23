@@ -15,13 +15,13 @@ Follow this steps to prepare a new release:
  
      `## [4.0.2](https://github.com/python-social-auth/social-core/releases/tag/4.0.2) - 2021-01-10`
 
-3. Commit your changes with a commit message similar to:
+3. Commit your changes following [Conventional Commits](https://www.conventionalcommits.org/), with a commit message similar to:
 
-   `Version bump 4.0.2`
+   `chore: release 4.0.2`
 
-4. Open a pull-request against `master` with a title similar to:
+4. Open a pull-request against `master` using the default title matching the commit message:
 
-    `Release 4.0.2`
+   `chore: release 4.0.2`
 
    and fill the needed fields in the PR template
 
